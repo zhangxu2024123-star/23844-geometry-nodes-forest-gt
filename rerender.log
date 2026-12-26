@@ -1,0 +1,41 @@
+{
+  "blender": "5.0.0",
+  "samples": 64,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "frames": [
+    {
+      "file": "forest_overview.png",
+      "camera": "Cam_01_Forest_Overview",
+      "autumn": false,
+      "seconds": 119.4
+    },
+    {
+      "file": "forest_inside.png",
+      "camera": "Cam_02_Inside_Forest",
+      "autumn": false,
+      "seconds": 136.2
+    },
+    {
+      "file": "forest_canopy.png",
+      "camera": "Cam_03_Canopy_Up",
+      "autumn": false,
+      "seconds": 59.1
+    },
+    {
+      "file": "forest_birch_detail.png",
+      "camera": "Cam_04_Birch_Detail",
+      "autumn": false,
+      "seconds": 111.9
+    },
+    {
+      "file": "forest_autumn_overview.png",
+      "camera": "Cam_05_Autumn_Overview",
+      "autumn": true,
+      "seconds": 130.5
+    }
+  ],
+  "elapsed_total": 557.2
+}
