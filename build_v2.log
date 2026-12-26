@@ -1,0 +1,40 @@
+/home/ops/gt23844/build_forest_v2.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new(name); m.use_nodes = True
+BUILD START /home/ops/gt23844/forest_gn_v2.blend
+assets: trees ...
+  tree Birch_A H 11.0 verts 13908 faces 4084 leaves 3208
+  tree Birch_B H 12.8 verts 17856 faces 5244 leaves 4118
+  tree Birch_A_Aut H 11.0 verts 13908 faces 4084 leaves 3208
+  tree Birch_B_Aut H 12.8 verts 17856 faces 5244 leaves 4118
+  tree Oak_A H 10.0 verts 19934 faces 5728 leaves 4653
+  tree Oak_B H 11.5 verts 19622 faces 5638 leaves 4581
+  tree Oak_A_Aut H 10.0 verts 19934 faces 5728 leaves 4653
+  tree Oak_B_Aut H 11.5 verts 19622 faces 5638 leaves 4581
+  asset Snag_A
+  asset Snag_B
+  asset Stump_A
+  asset Stump_B
+  asset Fern_A
+  asset Fern_B
+  asset Shrub_A
+  asset Shrub_B
+  asset Shrub_C
+  asset Rock_A
+  asset Rock_B
+  asset Rock_C
+  asset Mushroom_A
+  asset Mushroom_B
+  asset Log_A
+  asset Log_B
+  asset Grass_A
+  asset Grass_B
+  asset Grass_C
+/home/ops/gt23844/build_forest_v2.py:567: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world = bpy.data.worlds.new("Forest_Sky"); sc.world = world; world.use_nodes = True
+00:03.133  cycles           | WARNING CUEW initialization failed: Error opening the library
+Info: Saved as "forest_gn_v2.blend"
+SAVED /home/ops/gt23844/forest_gn_v2.blend
+BUILD DONE 2.5s
+Blender 5.0.0 (hash a37564c4df7a built 2025-11-18 10:44:21)
+
+Blender quit
