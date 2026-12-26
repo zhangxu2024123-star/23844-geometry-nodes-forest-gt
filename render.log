@@ -1,0 +1,15 @@
+00:00.758  blend            | Read blend: "/home/ops/gt23844/forest_gn_v4.blend"
+02:00.295  render           | Saved: '/home/ops/gt23844/final_v4/forest_overview.png'
+RENDER_DONE {"file": "forest_overview.png", "camera": "Cam_01_Forest_Overview", "autumn": false, "seconds": 119.4}
+04:16.540  render           | Saved: '/home/ops/gt23844/final_v4/forest_inside.png'
+RENDER_DONE {"file": "forest_inside.png", "camera": "Cam_02_Inside_Forest", "autumn": false, "seconds": 136.2}
+05:15.638  render           | Saved: '/home/ops/gt23844/final_v4/forest_canopy.png'
+RENDER_DONE {"file": "forest_canopy.png", "camera": "Cam_03_Canopy_Up", "autumn": false, "seconds": 59.1}
+07:07.528  render           | Saved: '/home/ops/gt23844/final_v4/forest_birch_detail.png'
+RENDER_DONE {"file": "forest_birch_detail.png", "camera": "Cam_04_Birch_Detail", "autumn": false, "seconds": 111.9}
+09:18.020  render           | Saved: '/home/ops/gt23844/final_v4/forest_autumn_overview.png'
+RENDER_DONE {"file": "forest_autumn_overview.png", "camera": "Cam_05_Autumn_Overview", "autumn": true, "seconds": 130.5}
+ALL_DONE 557.2
+Blender 5.0.0 (hash a37564c4df7a built 2025-11-18 10:44:21)
+
+Blender quit
