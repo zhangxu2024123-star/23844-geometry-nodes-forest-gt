@@ -1,0 +1,456 @@
+{
+  "blender_version": "5.0.0",
+  "blend_file": "/home/ops/gt23844/forest_gn_v4.blend",
+  "file_size_bytes": 2996489,
+  "checks": {
+    "ground_exists": true,
+    "ground_modifier_names": [
+      "GN_Terrain",
+      "GN_Forest"
+    ],
+    "gn_forest_present": true,
+    "gn_terrain_present": true,
+    "default_instances": 343,
+    "passed": 19,
+    "failed": 0,
+    "all_parameter_tests_pass": true,
+    "has_native_gn_modifier": true,
+    "has_external_dependencies": false
+  },
+  "inventory": {
+    "scenes": 1,
+    "objects": 39,
+    "mesh_objects": 32,
+    "mesh_datablocks": 32,
+    "materials": 19,
+    "geometry_node_groups": [
+      "GN_Forest",
+      "GN_Terrain"
+    ],
+    "collections": [
+      "INST_Birch_Autumn",
+      "INST_Birch_Summer",
+      "INST_DeadSnags",
+      "INST_Fern",
+      "INST_Grass",
+      "INST_Log",
+      "INST_Mushroom",
+      "INST_Oak_Autumn",
+      "INST_Oak_Summer",
+      "INST_Rock",
+      "INST_Shrub",
+      "INST_Spruce"
+    ],
+    "cameras": [
+      "Cam_01_Forest_Overview",
+      "Cam_02_Inside_Forest",
+      "Cam_03_Canopy_Up",
+      "Cam_04_Birch_Detail",
+      "Cam_05_Autumn_Overview"
+    ],
+    "lights": [
+      "Sky_Fill",
+      "Sun_Key"
+    ],
+    "texts": [
+      "README_PARAMETERS.md"
+    ],
+    "images": [],
+    "libraries": [],
+    "actions": [],
+    "worlds": [
+      "Forest_Sky"
+    ],
+    "material_node_trees": 19
+  },
+  "external_files": [],
+  "collection_membership": {
+    "INST_Birch_Autumn": [
+      "Birch_A_Aut",
+      "Birch_B_Aut"
+    ],
+    "INST_Birch_Summer": [
+      "Birch_A",
+      "Birch_B"
+    ],
+    "INST_DeadSnags": [
+      "Snag_A",
+      "Snag_B",
+      "Stump_A",
+      "Stump_B"
+    ],
+    "INST_Fern": [
+      "Fern_A",
+      "Fern_B"
+    ],
+    "INST_Grass": [
+      "Grass_A",
+      "Grass_B",
+      "Grass_C"
+    ],
+    "INST_Log": [
+      "Log_A",
+      "Log_B"
+    ],
+    "INST_Mushroom": [
+      "Mushroom_A",
+      "Mushroom_B"
+    ],
+    "INST_Oak_Autumn": [
+      "Oak_A_Aut",
+      "Oak_B_Aut"
+    ],
+    "INST_Oak_Summer": [
+      "Oak_A",
+      "Oak_B"
+    ],
+    "INST_Rock": [
+      "Rock_A",
+      "Rock_B",
+      "Rock_C"
+    ],
+    "INST_Shrub": [
+      "Shrub_A",
+      "Shrub_B",
+      "Shrub_C"
+    ],
+    "INST_Spruce": [
+      "Spruce_A",
+      "Spruce_B",
+      "Spruce_C",
+      "Spruce_D"
+    ]
+  },
+  "node_groups": {
+    "GN_Forest": {
+      "nodes": 257,
+      "links": 365,
+      "node_types": {
+        "ShaderNodeCombineXYZ": 58,
+        "ShaderNodeMath": 47,
+        "ShaderNodeVectorMath": 40,
+        "ShaderNodeTexWhiteNoise": 36,
+        "FunctionNodeCompare": 19,
+        "FunctionNodeBooleanMath": 14,
+        "GeometryNodeCollectionInfo": 12,
+        "FunctionNodeEulerToRotation": 10,
+        "GeometryNodeInstanceOnPoints": 10,
+        "GeometryNodeDistributePointsOnFaces": 2,
+        "GeometryNodeDeleteGeometry": 2,
+        "GeometryNodeSwitch": 2,
+        "NodeGroupInput": 1,
+        "NodeGroupOutput": 1,
+        "GeometryNodeInputPosition": 1,
+        "ShaderNodeTexNoise": 1,
+        "GeometryNodeJoinGeometry": 1
+      }
+    },
+    "GN_Terrain": {
+      "nodes": 10,
+      "links": 14,
+      "node_types": {
+        "ShaderNodeMath": 3,
+        "NodeGroupInput": 1,
+        "NodeGroupOutput": 1,
+        "GeometryNodeInputPosition": 1,
+        "ShaderNodeSeparateXYZ": 1,
+        "ShaderNodeTexNoise": 1,
+        "ShaderNodeCombineXYZ": 1,
+        "GeometryNodeSetPosition": 1
+      }
+    }
+  },
+  "modifiers": [
+    {
+      "object": "Ground_Terrain",
+      "modifier": "GN_Terrain",
+      "node_group": "GN_Terrain",
+      "show_viewport": true,
+      "show_render": true
+    },
+    {
+      "object": "Ground_Terrain",
+      "modifier": "GN_Forest",
+      "node_group": "GN_Forest",
+      "show_viewport": true,
+      "show_render": true
+    }
+  ],
+  "forest_interface": [
+    {
+      "name": "Seed",
+      "id": "Socket_1",
+      "type": "NodeSocketInt",
+      "default": 23,
+      "description": "随机种子"
+    },
+    {
+      "name": "Density_Max",
+      "id": "Socket_2",
+      "type": "NodeSocketFloat",
+      "default": 0.054999999701976776,
+      "description": "树密度(株/㎡)"
+    },
+    {
+      "name": "Distance_Min",
+      "id": "Socket_3",
+      "type": "NodeSocketFloat",
+      "default": 4.599999904632568,
+      "description": "树最小间距(m)"
+    },
+    {
+      "name": "Conifer_Ratio",
+      "id": "Socket_4",
+      "type": "NodeSocketFloat",
+      "default": 0.5199999809265137,
+      "description": "针叶树占比"
+    },
+    {
+      "name": "Broadleaf_Ratio",
+      "id": "Socket_5",
+      "type": "NodeSocketFloat",
+      "default": 0.36000001430511475,
+      "description": "阔叶树占比"
+    },
+    {
+      "name": "Scale_Min",
+      "id": "Socket_6",
+      "type": "NodeSocketFloat",
+      "default": 0.7200000286102295,
+      "description": ""
+    },
+    {
+      "name": "Scale_Max",
+      "id": "Socket_7",
+      "type": "NodeSocketFloat",
+      "default": 1.2599999904632568,
+      "description": ""
+    },
+    {
+      "name": "Glade_Threshold",
+      "id": "Socket_8",
+      "type": "NodeSocketFloat",
+      "default": 0.5600000023841858,
+      "description": "林间空地阈值"
+    },
+    {
+      "name": "Forest_Radius",
+      "id": "Socket_9",
+      "type": "NodeSocketFloat",
+      "default": 26.0,
+      "description": "森林半径(m)"
+    },
+    {
+      "name": "Clearing_Radius",
+      "id": "Socket_10",
+      "type": "NodeSocketFloat",
+      "default": 5.5,
+      "description": "入口空地半径(m)"
+    },
+    {
+      "name": "Autumn",
+      "id": "Socket_11",
+      "type": "NodeSocketBool",
+      "default": false,
+      "description": "季节"
+    },
+    {
+      "name": "Understory_Density",
+      "id": "Socket_12",
+      "type": "NodeSocketFloat",
+      "default": 0.75,
+      "description": "林下植被密度"
+    },
+    {
+      "name": "Understory_Spacing",
+      "id": "Socket_13",
+      "type": "NodeSocketFloat",
+      "default": 1.600000023841858,
+      "description": "林下植被间距(m)"
+    }
+  ],
+  "terrain_interface": [
+    {
+      "name": "Terrain_Amplitude",
+      "id": "Socket_1",
+      "type": "NodeSocketFloat",
+      "default": 1.600000023841858
+    },
+    {
+      "name": "Terrain_Scale",
+      "id": "Socket_2",
+      "type": "NodeSocketFloat",
+      "default": 0.054999999701976776
+    }
+  ],
+  "forest_defaults": {
+    "Seed": 23,
+    "Density_Max": 0.054999999701976776,
+    "Distance_Min": 4.599999904632568,
+    "Conifer_Ratio": 0.5199999809265137,
+    "Broadleaf_Ratio": 0.36000001430511475,
+    "Scale_Min": 0.7200000286102295,
+    "Scale_Max": 1.2599999904632568,
+    "Glade_Threshold": 0.5600000023841858,
+    "Forest_Radius": 26.0,
+    "Clearing_Radius": 5.5,
+    "Autumn": false,
+    "Understory_Density": 0.75,
+    "Understory_Spacing": 1.600000023841858
+  },
+  "understory_interval_nodes": [
+    "C_Fern_up",
+    "C_Grass_up",
+    "C_Log_up",
+    "C_Mushroom_up",
+    "C_Rock_up",
+    "C_Shrub_up"
+  ],
+  "tests": [
+    {
+      "name": "density_0.02_reduces_trees",
+      "pass": true,
+      "trees_before": 30,
+      "trees_after": 17,
+      "instances_after": 330
+    },
+    {
+      "name": "density_0_removes_all_trees_keeps_understory",
+      "pass": true,
+      "instances_before": 343,
+      "instances_after": 313,
+      "trees_before": 30,
+      "trees_after": 0
+    },
+    {
+      "name": "reset_restores_exact_layout",
+      "pass": true,
+      "layout_base": "3cd201ba7c9a9a3e",
+      "layout_reset": "3cd201ba7c9a9a3e",
+      "total": 343
+    },
+    {
+      "name": "seed_99_changes_layout",
+      "pass": true,
+      "layout_default": "3cd201ba7c9a9a3e",
+      "layout_seed99": "b46ed5c2f11f4b9d",
+      "instances": 358
+    },
+    {
+      "name": "distance_min_8_thins_trees",
+      "pass": true,
+      "trees_before": 30,
+      "trees_after": 12
+    },
+    {
+      "name": "conifer_ratio_1_is_mutually_exclusive",
+      "pass": true,
+      "conifer": 30,
+      "broadleaf_summer": 0,
+      "broadleaf_autumn": 0,
+      "deadwood": 0
+    },
+    {
+      "name": "conifer_ratio_0_no_conifers",
+      "pass": true,
+      "conifer": 0,
+      "broadleaf": 11
+    },
+    {
+      "name": "broadleaf_ratio_0_removes_broadleaf",
+      "pass": true,
+      "broadleaf": 0,
+      "trees": 30
+    },
+    {
+      "name": "scale_max_2_scales_trees_up",
+      "pass": true,
+      "before_min": 0.727,
+      "before_max": 1.237,
+      "after_max": 1.946
+    },
+    {
+      "name": "scale_min_0.4_scales_trees_down",
+      "pass": true,
+      "before_min": 0.727,
+      "after_min": 0.411
+    },
+    {
+      "name": "glade_threshold_0.2_clears_forest",
+      "pass": true,
+      "instances_after": 0
+    },
+    {
+      "name": "forest_radius_15_shrinks_forest",
+      "pass": true,
+      "instances_before": 343,
+      "instances_after": 121,
+      "trees_before": 30,
+      "trees_after": 13
+    },
+    {
+      "name": "clearing_radius_0_populates_clearing",
+      "pass": true,
+      "instances_before": 343,
+      "instances_after": 364
+    },
+    {
+      "name": "autumn_true_swaps_to_autumn_variants",
+      "pass": true,
+      "summer_before": 13,
+      "autumn_before": 0,
+      "summer_after": 0,
+      "autumn_after": 13,
+      "autumn_sources": [
+        "Birch_A_Aut",
+        "Birch_B_Aut",
+        "Oak_A_Aut",
+        "Oak_B_Aut"
+      ]
+    },
+    {
+      "name": "understory_density_0.1_thins_ground_cover",
+      "pass": true,
+      "instances_before": 343,
+      "instances_after": 133,
+      "trees_after": 30
+    },
+    {
+      "name": "understory_spacing_4_thins_ground_cover",
+      "pass": true,
+      "instances_before": 343,
+      "instances_after": 108
+    },
+    {
+      "name": "all_defaults_restored_identically",
+      "pass": true,
+      "layout_base": "3cd201ba7c9a9a3e",
+      "layout_final": "3cd201ba7c9a9a3e",
+      "total": 343
+    },
+    {
+      "name": "terrain_amplitude_changes_elevation",
+      "pass": true,
+      "default_z": [
+        -0.3354,
+        0.3892,
+        0.0056
+      ],
+      "amplitude_4_z": [
+        -0.8384,
+        0.9729,
+        0.014
+      ]
+    },
+    {
+      "name": "terrain_reset_restores_relief",
+      "pass": true,
+      "reset_z": [
+        -0.3354,
+        0.3892,
+        0.0056
+      ]
+    }
+  ],
+  "generated_at": "2026-12-26 05:16:36 +0000"
+}
