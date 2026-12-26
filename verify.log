@@ -1,0 +1,43 @@
+00:00.375  blend            | Read blend: "/home/ops/gt23844/forest_gn_v4.blend"
+/home/ops/gt23844/scripts/verify_v4.py:59: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  "material_node_trees": sum(1 for m in bpy.data.materials if m.use_nodes and m.node_tree),
+SNAP {"label": "default", "total_instances": 343, "trees": 30, "conifer": 16, "broadleaf_summer": 13, "broadleaf_autumn": 0, "layout": "3cd201ba7c9a9a3e"}
+SNAP {"label": "density_0.02", "total_instances": 330, "trees": 17, "conifer": 8, "broadleaf_summer": 9, "broadleaf_autumn": 0, "layout": "69ffd3a27faa9d29"}
+TEST density_0.02_reduces_trees         PASS {"trees_before": 30, "trees_after": 17, "instances_after": 330}
+SNAP {"label": "density_0", "total_instances": 313, "trees": 0, "conifer": 0, "broadleaf_summer": 0, "broadleaf_autumn": 0, "layout": "455657d0ab784e44"}
+TEST density_0_removes_all_trees_keeps_understory PASS {"instances_before": 343, "instances_after": 313, "trees_before": 30, "trees_after": 0}
+SNAP {"label": "reset_after_density", "total_instances": 343, "trees": 30, "conifer": 16, "broadleaf_summer": 13, "broadleaf_autumn": 0, "layout": "3cd201ba7c9a9a3e"}
+TEST reset_restores_exact_layout        PASS {"layout_base": "3cd201ba7c9a9a3e", "layout_reset": "3cd201ba7c9a9a3e", "total": 343}
+SNAP {"label": "seed_99", "total_instances": 358, "trees": 36, "conifer": 15, "broadleaf_summer": 14, "broadleaf_autumn": 0, "layout": "b46ed5c2f11f4b9d"}
+TEST seed_99_changes_layout             PASS {"layout_default": "3cd201ba7c9a9a3e", "layout_seed99": "b46ed5c2f11f4b9d", "instances": 358}
+SNAP {"label": "distance_8", "total_instances": 325, "trees": 12, "conifer": 8, "broadleaf_summer": 3, "broadleaf_autumn": 0, "layout": "e40a264a4dfaae3a"}
+TEST distance_min_8_thins_trees         PASS {"trees_before": 30, "trees_after": 12}
+SNAP {"label": "conifer_1.0", "total_instances": 343, "trees": 30, "conifer": 30, "broadleaf_summer": 0, "broadleaf_autumn": 0, "layout": "08e4d9ae783a1c58"}
+TEST conifer_ratio_1_is_mutually_exclusive PASS {"conifer": 30, "broadleaf_summer": 0, "broadleaf_autumn": 0, "deadwood": 0}
+SNAP {"label": "conifer_0_broadleaf_0.52", "total_instances": 343, "trees": 30, "conifer": 0, "broadleaf_summer": 11, "broadleaf_autumn": 0, "layout": "49f80bd6838502f0"}
+TEST conifer_ratio_0_no_conifers        PASS {"conifer": 0, "broadleaf": 11}
+SNAP {"label": "broadleaf_0", "total_instances": 343, "trees": 30, "conifer": 16, "broadleaf_summer": 0, "broadleaf_autumn": 0, "layout": "6f08710a85ad5ecd"}
+TEST broadleaf_ratio_0_removes_broadleaf PASS {"broadleaf": 0, "trees": 30}
+TEST scale_max_2_scales_trees_up        PASS {"before_min": 0.727, "before_max": 1.237, "after_max": 1.946}
+TEST scale_min_0.4_scales_trees_down    PASS {"before_min": 0.727, "after_min": 0.411}
+SNAP {"label": "glade_0.2", "total_instances": 0, "trees": 0, "conifer": 0, "broadleaf_summer": 0, "broadleaf_autumn": 0, "layout": "4f53cda18c2baa0c"}
+TEST glade_threshold_0.2_clears_forest  PASS {"instances_after": 0}
+SNAP {"label": "radius_15", "total_instances": 121, "trees": 13, "conifer": 6, "broadleaf_summer": 7, "broadleaf_autumn": 0, "layout": "8933c7570c0000c9"}
+TEST forest_radius_15_shrinks_forest    PASS {"instances_before": 343, "instances_after": 121, "trees_before": 30, "trees_after": 13}
+SNAP {"label": "clearing_0", "total_instances": 364, "trees": 32, "conifer": 18, "broadleaf_summer": 13, "broadleaf_autumn": 0, "layout": "adae9d59cb9062eb"}
+TEST clearing_radius_0_populates_clearing PASS {"instances_before": 343, "instances_after": 364}
+SNAP {"label": "autumn_true", "total_instances": 343, "trees": 30, "conifer": 16, "broadleaf_summer": 0, "broadleaf_autumn": 13, "layout": "9f68aebfae1ae126"}
+TEST autumn_true_swaps_to_autumn_variants PASS {"summer_before": 13, "autumn_before": 0, "summer_after": 0, "autumn_after": 13, "autumn_sources": ["Birch_A_Aut", "Birch_B_Aut", "Oak_A_Aut", "Oak_B_Aut"]}
+SNAP {"label": "understory_0.1", "total_instances": 133, "trees": 30, "conifer": 16, "broadleaf_summer": 13, "broadleaf_autumn": 0, "layout": "3460110d41eb2674"}
+TEST understory_density_0.1_thins_ground_cover PASS {"instances_before": 343, "instances_after": 133, "trees_after": 30}
+SNAP {"label": "understory_spacing_4", "total_instances": 108, "trees": 30, "conifer": 16, "broadleaf_summer": 13, "broadleaf_autumn": 0, "layout": "1abeb1920ec7a955"}
+TEST understory_spacing_4_thins_ground_cover PASS {"instances_before": 343, "instances_after": 108}
+SNAP {"label": "final_reset", "total_instances": 343, "trees": 30, "conifer": 16, "broadleaf_summer": 13, "broadleaf_autumn": 0, "layout": "3cd201ba7c9a9a3e"}
+TEST all_defaults_restored_identically  PASS {"layout_base": "3cd201ba7c9a9a3e", "layout_final": "3cd201ba7c9a9a3e", "total": 343}
+TEST terrain_amplitude_changes_elevation PASS {"default_z": [-0.3354, 0.3892, 0.0056], "amplitude_4_z": [-0.8384, 0.9729, 0.014]}
+TEST terrain_reset_restores_relief      PASS {"reset_z": [-0.3354, 0.3892, 0.0056]}
+WROTE /home/ops/gt23844/verify_report_v4.json
+VERIFY_DONE {"ground_exists": true, "ground_modifier_names": ["GN_Terrain", "GN_Forest"], "gn_forest_present": true, "gn_terrain_present": true, "default_instances": 343, "passed": 19, "failed": 0, "all_parameter_tests_pass": true, "has_native_gn_modifier": true, "has_external_dependencies": false}
+Blender 5.0.0 (hash a37564c4df7a built 2025-11-18 10:44:21)
+
+Blender quit
